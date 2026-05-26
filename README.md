@@ -1,42 +1,51 @@
 <!--
   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  Drop this into github.com/mohanendrasidda/mohanendrasidda
-  (repo name must equal your username for it to render on profile).
+  github.com/mohanendrasidda/mohanendrasidda
   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 -->
 
 <div align="center">
 
 <a href="https://github.com/mohanendrasidda">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=900&color=7AA2F7&center=true&vCenter=true&width=640&lines=Founder+%26+CEO+%40+Chitraka;Cybersecurity+%26+Distributed+Systems+Researcher;Building+at+the+seam+of+research+%2B+industry" alt="intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=900&color=7AA2F7&center=true&vCenter=true&width=760&lines=Researcher+%C2%B7+Blockchain%2C+Cryptography%2C+Security+for+VR%2FAR%2FXR;SOC+Analyst+%C2%B7+University+of+Nebraska+System;Building+Chitraka+%C2%B7+Food+Traceability+SaaS" alt="intro" />
 </a>
 
 </div>
 
 ---
 
-### 👋 About
+### About
 
-**Founder & CEO @ [Chitraka](https://chitraka.com)** · **CS @ University of Nebraska–Lincoln** · **Cybersecurity Researcher**
+CS Master's at the University of Nebraska–Lincoln (Aug 2023 – Dec 2025), continuing as a graduate research assistant in distributed systems and cryptography. Previously a research assistant at the National University of Singapore. Manuscript in preparation for the IEEE Open Journal of the Computer Society on a criticality-binding ledger for VR/AR/XR trust and settlement.
 
-I build systems that solve real problems — from food-supply-chain compliance software to autonomous job-hunting pipelines. My work sits at the intersection of **applied security**, **systems engineering**, and **startup building**.
+SOC Analyst at the University of Nebraska System — running Splunk Enterprise Security and Palo Alto Networks Cortex for threat detection and incident response. Practicing offensive security through TryHackMe; Pre Security cert done.
 
-### 🔭 Currently
+At Chitraka, building a food traceability platform for mid-size food processors that unifies traceability, compliance, and recall data currently scattered across spreadsheets, ERPs, paper logs, and supplier systems. Customer discovery and MVP validation stage. Advancing in the UNL Husker Venture Fund.
 
-- 🌾 **[Chitraka](https://chitraka.com)** — FoodTech SaaS helping food businesses achieve FSMA 204 traceability compliance
-- 📄 **IEEE OJ-CS** — A Protocol-Enforced Criticality-Binding Ledger with Governance-Layer Isolation for Mixed-Criticality Distributed Systems
-- 🤖 **Autonomous Job Pipeline** — Node.js + Playwright + AI: discover → evaluate → tailor → apply
-- 🌉 **gemini-bridge** — Python MCP server bridging Claude ↔ Gemini for multi-model workflows
+### Currently
 
-### 🛠️ Stack
+- 📄 IEEE OJ-CS manuscript on criticality-binding consensus for multi-user XR systems
+- 🛡️ Applied AI for SOC: MCP servers for Splunk, incident-triage automation
+- 🌾 Chitraka customer discovery: interviewing food processors on FSMA 204 lot-tracking gaps
+- 🎯 TryHackMe: Pre Security done, working toward Junior Penetration Tester
+
+### Stack
 
 **Languages**
 
+![Python](https://img.shields.io/badge/Python-1E1E2E?style=for-the-badge&logo=python&logoColor=7AA2F7)
 ![JavaScript](https://img.shields.io/badge/JavaScript-1E1E2E?style=for-the-badge&logo=javascript&logoColor=7AA2F7)
 ![TypeScript](https://img.shields.io/badge/TypeScript-1E1E2E?style=for-the-badge&logo=typescript&logoColor=7AA2F7)
-![Python](https://img.shields.io/badge/Python-1E1E2E?style=for-the-badge&logo=python&logoColor=7AA2F7)
 ![C](https://img.shields.io/badge/C-1E1E2E?style=for-the-badge&logo=c&logoColor=7AA2F7)
 ![SQL](https://img.shields.io/badge/SQL-1E1E2E?style=for-the-badge&logo=postgresql&logoColor=7AA2F7)
+
+**Security**
+
+![Splunk](https://img.shields.io/badge/Splunk-1E1E2E?style=for-the-badge&logo=splunk&logoColor=7AA2F7)
+![Palo Alto Networks](https://img.shields.io/badge/Palo%20Alto%20Networks-1E1E2E?style=for-the-badge&logo=paloaltonetworks&logoColor=7AA2F7)
+![TryHackMe](https://img.shields.io/badge/TryHackMe-1E1E2E?style=for-the-badge&logo=tryhackme&logoColor=7AA2F7)
+![Wireshark](https://img.shields.io/badge/Wireshark-1E1E2E?style=for-the-badge&logo=wireshark&logoColor=7AA2F7)
+![Linux](https://img.shields.io/badge/Linux-1E1E2E?style=for-the-badge&logo=linux&logoColor=7AA2F7)
 
 **Frameworks & Tools**
 
@@ -47,35 +56,32 @@ I build systems that solve real problems — from food-supply-chain compliance s
 ![MongoDB](https://img.shields.io/badge/MongoDB-1E1E2E?style=for-the-badge&logo=mongodb&logoColor=7AA2F7)
 ![Docker](https://img.shields.io/badge/Docker-1E1E2E?style=for-the-badge&logo=docker&logoColor=7AA2F7)
 ![Git](https://img.shields.io/badge/Git-1E1E2E?style=for-the-badge&logo=git&logoColor=7AA2F7)
-![Linux](https://img.shields.io/badge/Linux-1E1E2E?style=for-the-badge&logo=linux&logoColor=7AA2F7)
 ![macOS](https://img.shields.io/badge/macOS-1E1E2E?style=for-the-badge&logo=apple&logoColor=7AA2F7)
 
-**Domains**
+**Research Areas**
 
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-1E1E2E?style=for-the-badge&logo=hackthebox&logoColor=7AA2F7)
-![Distributed Systems](https://img.shields.io/badge/Distributed%20Systems-1E1E2E?style=for-the-badge)
-![Food Safety Tech](https://img.shields.io/badge/Food%20Safety%20Tech-1E1E2E?style=for-the-badge)
+![Blockchain Architecture](https://img.shields.io/badge/Blockchain%20Architecture-1E1E2E?style=for-the-badge)
+![Distributed Ledger Tech](https://img.shields.io/badge/Distributed%20Ledger%20Tech-1E1E2E?style=for-the-badge)
+![Cryptography](https://img.shields.io/badge/Cryptography-1E1E2E?style=for-the-badge)
+![VR/AR/XR Systems](https://img.shields.io/badge/VR%2FAR%2FXR%20Systems-1E1E2E?style=for-the-badge)
 
-### 📌 Featured Projects
+### Featured Projects
 
 <div align="center">
 
-<a href="https://github.com/mohanendrasidda/criticality-binding-ledger-simulation">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohanendrasidda&repo=criticality-binding-ledger-simulation&theme=tokyonight&hide_border=true&bg_color=1a1b27" />
-</a>
 <a href="https://github.com/mohanendrasidda/launchd-folder-organizer">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohanendrasidda&repo=launchd-folder-organizer&theme=tokyonight&hide_border=true&bg_color=1a1b27" />
 </a>
-<a href="https://github.com/mohanendrasidda/chitraka-tracking">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohanendrasidda&repo=chitraka-tracking&theme=tokyonight&hide_border=true&bg_color=1a1b27" />
+<a href="https://github.com/mohanendrasidda/criticality-binding-ledger-simulation">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohanendrasidda&repo=criticality-binding-ledger-simulation&theme=tokyonight&hide_border=true&bg_color=1a1b27" />
 </a>
-<a href="https://github.com/mohanendrasidda/zkverse">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohanendrasidda&repo=zkverse&theme=tokyonight&hide_border=true&bg_color=1a1b27" />
+<a href="https://github.com/mohanendrasidda/worklog-soc">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohanendrasidda&repo=worklog-soc&theme=tokyonight&hide_border=true&bg_color=1a1b27" />
 </a>
 
 </div>
 
-### 📈 GitHub Signal
+### GitHub Signal
 
 <div align="center">
 
@@ -92,7 +98,7 @@ I build systems that solve real problems — from food-supply-chain compliance s
 
 </div>
 
-### 🤝 Connect
+### Connect
 
 <div align="center">
 
@@ -107,7 +113,7 @@ I build systems that solve real problems — from food-supply-chain compliance s
 
 <div align="center">
 
-<sub><i>"Build things that matter. Ship things that work."</i></sub>
+<sub>Open to PhD positions, security or research collaboration, and open-source contributions.</sub>
 
 <br/><br/>
 
