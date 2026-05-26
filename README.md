@@ -1,115 +1,116 @@
-# Hey, I'm Sidd 👋
+<!--
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Drop this into github.com/mohanendrasidda/mohanendrasidda
+  (repo name must equal your username for it to render on profile).
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+-->
 
-**Founder & CEO @ [Chitraka](https://chitraka.com) · CS @ University of Nebraska–Lincoln · Cybersecurity Researcher**
+<div align="center">
 
-I build systems that solve real problems — from food supply chain compliance software to autonomous job-hunting pipelines. Currently focused on the intersection of **applied security**, **systems engineering**, and **startup building**.
+<a href="https://github.com/mohanendrasidda">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=900&color=7AA2F7&center=true&vCenter=true&width=640&lines=Founder+%26+CEO+%40+Chitraka;Cybersecurity+%26+Distributed+Systems+Researcher;Building+at+the+seam+of+research+%2B+industry" alt="intro" />
+</a>
+
+</div>
 
 ---
 
-### 🔭 What I'm Working On
+### 👋 About
 
-- **Chitraka** — FoodTech SaaS platform helping food businesses achieve FSMA 204 traceability compliance
-- **IEEE OJ-CS Paper** — "A Protocol-Enforced Criticality-Binding Ledger with Governance-Layer Isolation for Mixed-Criticality Distributed Systems"
-- **Autonomous Job Pipeline** — Node.js system using Playwright + AI to discover, evaluate, tailor, and apply to cybersecurity roles
-- **gemini-bridge** — Python MCP server bridging Claude ↔ Gemini for multi-model AI workflows
+**Founder & CEO @ [Chitraka](https://chitraka.com)** · **CS @ University of Nebraska–Lincoln** · **Cybersecurity Researcher**
 
----
+I build systems that solve real problems — from food-supply-chain compliance software to autonomous job-hunting pipelines. My work sits at the intersection of **applied security**, **systems engineering**, and **startup building**.
 
-### 🛠️ Tech Stack
+### 🔭 Currently
+
+- 🌾 **[Chitraka](https://chitraka.com)** — FoodTech SaaS helping food businesses achieve FSMA 204 traceability compliance
+- 📄 **IEEE OJ-CS** — A Protocol-Enforced Criticality-Binding Ledger with Governance-Layer Isolation for Mixed-Criticality Distributed Systems
+- 🤖 **Autonomous Job Pipeline** — Node.js + Playwright + AI: discover → evaluate → tailor → apply
+- 🌉 **gemini-bridge** — Python MCP server bridging Claude ↔ Gemini for multi-model workflows
+
+### 🛠️ Stack
 
 **Languages**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
-![HTML/CSS](https://img.shields.io/badge/HTML%2FCSS-E34F26?style=flat&logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-1E1E2E?style=for-the-badge&logo=javascript&logoColor=7AA2F7)
+![TypeScript](https://img.shields.io/badge/TypeScript-1E1E2E?style=for-the-badge&logo=typescript&logoColor=7AA2F7)
+![Python](https://img.shields.io/badge/Python-1E1E2E?style=for-the-badge&logo=python&logoColor=7AA2F7)
+![C](https://img.shields.io/badge/C-1E1E2E?style=for-the-badge&logo=c&logoColor=7AA2F7)
+![SQL](https://img.shields.io/badge/SQL-1E1E2E?style=for-the-badge&logo=postgresql&logoColor=7AA2F7)
 
 **Frameworks & Tools**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![macOS](https://img.shields.io/badge/macOS-000000?style=flat&logo=apple&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-1E1E2E?style=for-the-badge&logo=nodedotjs&logoColor=7AA2F7)
+![Vue.js](https://img.shields.io/badge/Vue.js-1E1E2E?style=for-the-badge&logo=vuedotjs&logoColor=7AA2F7)
+![Playwright](https://img.shields.io/badge/Playwright-1E1E2E?style=for-the-badge&logo=playwright&logoColor=7AA2F7)
+![SQLite](https://img.shields.io/badge/SQLite-1E1E2E?style=for-the-badge&logo=sqlite&logoColor=7AA2F7)
+![MongoDB](https://img.shields.io/badge/MongoDB-1E1E2E?style=for-the-badge&logo=mongodb&logoColor=7AA2F7)
+![Docker](https://img.shields.io/badge/Docker-1E1E2E?style=for-the-badge&logo=docker&logoColor=7AA2F7)
+![Git](https://img.shields.io/badge/Git-1E1E2E?style=for-the-badge&logo=git&logoColor=7AA2F7)
+![Linux](https://img.shields.io/badge/Linux-1E1E2E?style=for-the-badge&logo=linux&logoColor=7AA2F7)
+![macOS](https://img.shields.io/badge/macOS-1E1E2E?style=for-the-badge&logo=apple&logoColor=7AA2F7)
 
 **Domains**
 
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-FF6F00?style=flat&logo=hackthebox&logoColor=white)
-![Distributed Systems](https://img.shields.io/badge/Distributed_Systems-6C3483?style=flat)
-![Food Safety Tech](https://img.shields.io/badge/Food_Safety_Tech-2E7D32?style=flat)
-
----
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-1E1E2E?style=for-the-badge&logo=hackthebox&logoColor=7AA2F7)
+![Distributed Systems](https://img.shields.io/badge/Distributed%20Systems-1E1E2E?style=for-the-badge)
+![Food Safety Tech](https://img.shields.io/badge/Food%20Safety%20Tech-1E1E2E?style=for-the-badge)
 
 ### 📌 Featured Projects
 
-<table>
-<tr>
-<td width="50%">
+<div align="center">
 
-**🧬 [Criticality Binding Ledger Simulation](https://github.com/mohanendrasidda/criticality-binding-ledger-simulation)**
+<a href="https://github.com/mohanendrasidda/criticality-binding-ledger-simulation">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohanendrasidda&repo=criticality-binding-ledger-simulation&theme=tokyonight&hide_border=true&bg_color=1a1b27" />
+</a>
+<a href="https://github.com/mohanendrasidda/launchd-folder-organizer">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohanendrasidda&repo=launchd-folder-organizer&theme=tokyonight&hide_border=true&bg_color=1a1b27" />
+</a>
+<a href="https://github.com/mohanendrasidda/chitraka-tracking">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohanendrasidda&repo=chitraka-tracking&theme=tokyonight&hide_border=true&bg_color=1a1b27" />
+</a>
+<a href="https://github.com/mohanendrasidda/zkverse">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohanendrasidda&repo=zkverse&theme=tokyonight&hide_border=true&bg_color=1a1b27" />
+</a>
 
-Python simulation of a protocol-enforced ledger for mixed-criticality distributed systems. Companion to my IEEE OJ-CS submission.
+</div>
 
-`Python` · `Distributed Systems` · `Research`
+### 📈 GitHub Signal
 
-</td>
-<td width="50%">
+<div align="center">
 
-**🗂️ [launchd-folder-organizer](https://github.com/mohanendrasidda/launchd-folder-organizer)**
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=mohanendrasidda&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&hide_title=true&card_width=420" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohanendrasidda&layout=compact&theme=tokyonight&hide_border=true&hide=ShaderLab,HLSL,html,css&card_width=340&langs_count=8" />
 
-Daily, idempotent, reversible folder organizer for macOS via launchd. Routes files into category folders without breaking git repos or virtualenvs.
+<br/>
 
-`Python` · `macOS` · `Automation`
+<img src="https://streak-stats.demolab.com?user=mohanendrasidda&theme=tokyonight&hide_border=true" width="98%" />
 
-</td>
-</tr>
-<tr>
-<td width="50%">
+<br/>
 
-**📊 [Chitraka Tracking](https://github.com/mohanendrasidda/chitraka-tracking)**
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mohanendrasidda&bg_color=1a1b27&color=7aa2f7&line=7aa2f7&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" width="98%" />
 
-Team tracking system for Chitraka — the FoodTech SaaS platform for FSMA 204 compliance.
-
-`TypeScript` · `FoodTech` · `SaaS`
-
-</td>
-<td width="50%">
-
-**🔐 [ZKverse](https://github.com/mohanendrasidda/zkverse)**
-
-Zero-knowledge proof explorations and implementations.
-
-`TypeScript` · `Cryptography` · `Privacy`
-
-</td>
-</tr>
-</table>
-
----
-
-### 📈 GitHub Stats
-
-<p>
-<img src="https://github-readme-stats.vercel.app/api?username=mohanendrasidda&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohanendrasidda&layout=compact&theme=github_dark&hide_border=true&hide=ShaderLab,HLSL" height="165" />
-</p>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mohanendrasidda&theme=github-dark-blue&hide_border=true" width="100%" />
-
----
+</div>
 
 ### 🤝 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohanendrasiddha/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohanendraapplication@gmail.com)
+<div align="center">
+
+<a href="https://www.linkedin.com/in/mohanendrasiddha/"><img src="https://img.shields.io/badge/LinkedIn-1E1E2E?style=for-the-badge&logo=linkedin&logoColor=7AA2F7" /></a>
+<a href="mailto:mohanendraapplication@gmail.com"><img src="https://img.shields.io/badge/Email-1E1E2E?style=for-the-badge&logo=gmail&logoColor=7AA2F7" /></a>
+<a href="https://chitraka.com"><img src="https://img.shields.io/badge/Chitraka-1E1E2E?style=for-the-badge&logo=leaflet&logoColor=7AA2F7" /></a>
+<a href="https://github.com/mohanendrasidda?tab=repositories"><img src="https://img.shields.io/badge/Repositories-1E1E2E?style=for-the-badge&logo=github&logoColor=7AA2F7" /></a>
+
+</div>
 
 ---
 
-<p align="center">
-<i>"Build things that matter, ship things that work."</i>
-</p>
+<div align="center">
+
+<sub><i>"Build things that matter. Ship things that work."</i></sub>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=mohanendrasidda&color=7aa2f7&style=flat-square&label=profile+views" />
+
+</div>
