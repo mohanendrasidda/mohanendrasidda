@@ -7,7 +7,7 @@
 <div align="center">
 
 <a href="https://github.com/mohanendrasidda">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=900&color=7AA2F7&center=true&vCenter=true&width=760&lines= Researcher+%C2%B7+Blockchain%2C+Cryptography%2C+Security+for+VR%2FAR%2FXR;SOC+Analyst+%C2%B7+University+of+Nebraska+System;Building+Chitraka+%C2%B7+Food+Traceability+SaaS" alt="intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=900&color=7AA2F7&center=true&vCenter=true&width=760&lines=Researcher+%C2%B7+Blockchain%2C+Cryptography%2C+Security+for+VR%2FAR%2FXR;SOC+Analyst+%C2%B7+University+of+Nebraska+System;Building+Chitraka+%C2%B7+Food+Traceability+SaaS" alt="intro" />
 </a>
 
 </div>
