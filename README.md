@@ -16,7 +16,7 @@
 
 ### About
 
-CS Master's at the University of Nebraska–Lincoln (Aug 2023 – Dec 2025), continuing as a graduate research assistant in distributed systems and cryptography. Previously a research assistant at the National University of Singapore. Manuscript in preparation for the IEEE Open Journal of the Computer Society on a criticality-binding ledger for VR/AR/XR trust and settlement.
+CS PhD student at the University of Nebraska–Lincoln since August 2026, researching the security of cyber-physical and distributed systems. Completing my CS Master's at UNL (started August 2023, thesis defense Spring 2027). Previously a research assistant at the National University of Singapore. Manuscript in preparation for the IEEE Open Journal of the Computer Society on a criticality-binding ledger for VR/AR/XR trust and settlement.
 
 Current research: security of PLC-based railway control systems, detecting stealthy tampering in the logic of wayside controllers such as interlockings, grade crossings and block signals. Paper submitted to IEEE INNOVARail 2027.
 
