@@ -7,7 +7,7 @@
 <div align="center">
 
 <a href="https://github.com/mohanendrasidda">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=900&color=7AA2F7&center=true&vCenter=true&width=900&lines=Researcher+%C2%B7+Blockchain%2C+Cryptography%2C+Security+for+VR%2FAR%2FXR;SOC+Analyst+%C2%B7+University+of+Nebraska+System;Building+Chitraka+%C2%B7+Food+Traceability+SaaS" alt="intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=900&color=7AA2F7&center=true&vCenter=true&width=900&lines=Researcher+%C2%B7+ICS%2C+Railway+and+XR+Security+%C2%B7+Cryptography;SOC+Analyst+%C2%B7+University+of+Nebraska+System;Building+Chitraka+%C2%B7+Food+Traceability+SaaS" alt="intro" />
 </a>
 
 </div>
@@ -18,12 +18,15 @@
 
 CS Master's at the University of Nebraska–Lincoln (Aug 2023 – Dec 2025), continuing as a graduate research assistant in distributed systems and cryptography. Previously a research assistant at the National University of Singapore. Manuscript in preparation for the IEEE Open Journal of the Computer Society on a criticality-binding ledger for VR/AR/XR trust and settlement.
 
+Current research: security of PLC-based railway control systems, detecting stealthy tampering in the logic of wayside controllers such as interlockings, grade crossings and block signals. Paper submitted to IEEE INNOVARail 2027.
+
 SOC Analyst at the University of Nebraska System — running Splunk Enterprise Security and Palo Alto Networks Cortex for threat detection and incident response. Practicing offensive security through TryHackMe; Pre Security cert done.
 
 At Chitraka, building a food traceability platform for mid-size food processors that unifies traceability, compliance, and recall data currently scattered across spreadsheets, ERPs, paper logs, and supplier systems. Customer discovery and MVP validation stage. Advancing in the UNL Husker Venture Fund.
 
 ### Currently
 
+- 🚆 Paper submitted to IEEE INNOVARail 2027: detecting stealthy tampering in railway wayside controllers
 - 📄 IEEE OJ-CS manuscript on criticality-binding consensus for multi-user XR systems
 - 🛡️ Applied AI for SOC: MCP servers for Splunk, incident-triage automation
 - 🌾 Chitraka customer discovery: interviewing food processors on FSMA 204 lot-tracking gaps
@@ -63,6 +66,7 @@ At Chitraka, building a food traceability platform for mid-size food processors 
 ![Blockchain Architecture](https://img.shields.io/badge/Blockchain%20Architecture-1E1E2E?style=for-the-badge)
 ![Distributed Ledger Tech](https://img.shields.io/badge/Distributed%20Ledger%20Tech-1E1E2E?style=for-the-badge)
 ![Cryptography](https://img.shields.io/badge/Cryptography-1E1E2E?style=for-the-badge)
+![ICS / PLC Security](https://img.shields.io/badge/ICS%20%2F%20PLC%20Security-1E1E2E?style=for-the-badge)
 ![VR/AR/XR Systems](https://img.shields.io/badge/VR%2FAR%2FXR%20Systems-1E1E2E?style=for-the-badge)
 
 ### Featured Projects
@@ -77,6 +81,9 @@ At Chitraka, building a food traceability platform for mid-size food processors 
 </a>
 <a href="https://github.com/mohanendrasidda/worklog-soc">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohanendrasidda&repo=worklog-soc&theme=tokyonight&hide_border=true&bg_color=1a1b27" />
+</a>
+<a href="https://github.com/mohanendrasidda/dr-mineral-universe">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohanendrasidda&repo=dr-mineral-universe&theme=tokyonight&hide_border=true&bg_color=1a1b27" />
 </a>
 
 </div>
